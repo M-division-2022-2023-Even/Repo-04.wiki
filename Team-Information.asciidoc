@@ -1,6 +1,7 @@
-SI NO.	NAME	                 ROLL NO	   SRN	           EMAIL	                        CONTACT NO.
-1	SAMHITA JAJEE	          1356	        01FE22BEC062	  samhitajajee22@gmail.com      	8310516517
-2	Goutami Mangalgi	  1357  	01fe22bec063	  gmangalgi1311@gamil.com	        7676317290
-3	Shubhan kulkarni	  1352	        01fe22bec056	  shubhankulkarni1@gmail.com	        8310432459
-4	Vinayak neginhal	  1307   	01fe22bcs199	  vinayakrn01@gmail.com	                7019857290
-5	SANKETH CHANDRA SHETTY	  1314  	01FE22BCS203	  shettysankethshetty1@gmail.com	7259172859
+|SI NO|NAME|ROLL NO|SRN|EMAIL|CONTACT NUMBER|
+|-----|----|-------|---|-----|--------------|
+|1|SAMHITA JAJEE|1356|O1FE22BEC062|samhitajajee22@gmail.com|8310516517|
+|2|GOUTAMI MANGALGI|1357|O1FE22BEC063|gmangalgi1311@gmail.com|7676317290|
+|3|SHUBHAN KULKARNI|1352|01FE22BEC056|shubhankulkarni@gmail.com|8310432459|
+|4|VINAYAK NEGINHAL|1307|01FE22BCS199|vinayakn01@gmail.com|7019857290|
+|5|SANKETH CHANDRA SHETTY|1314|01FE22BCS203|shettysanketshetty1@gmail.com|7259172859|
